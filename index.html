@@ -5,11 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Корзина недели</title>
 <style>
-:root{--bg:#f3f6ef;--card:#fff;--ink:#16231c;--mu:#6b7a70;--leaf:#1f6b4a;--leaf2:#dcebe1;--tom:#ff5a36;--butter:#ffe27a;--bd:#dfe6dc;
+:root{--bg:#fbf8f3;--card:#fff;--ink:#25211c;--mu:#7a7167;--leaf:#1f6b4a;--leaf2:#e8f1e4;--tom:#ff5a36;--butter:#ffe27a;--bd:#e9e2d7;
 --serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-box-sizing:border-box}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a14;--card:#1a2820;--ink:#eef5ee;--mu:#93a699;--leaf:#5fc08f;--leaf2:#23382d;--tom:#ff7a5a;--butter:#e6c94f;--bd:#2c3f33;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#101a14;--card:#1a2820;--ink:#eef5ee;--mu:#93a699;--leaf:#5fc08f;--leaf2:#23382d;--tom:#ff7a5a;--butter:#e6c94f;--bd:#2c3f33;color-scheme:dark}
+color-scheme:light;box-sizing:border-box}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 var(--sans)}
 body{padding-top:env(safe-area-inset-top,0px)}
@@ -46,9 +44,9 @@ input[type=range]{width:100%;height:36px;accent-color:var(--tom)}
 @media (prefers-reduced-motion:reduce){.load .big{animation:none}}
 .ck{text-align:left;max-width:300px;margin:24px auto;list-style:none;padding:0}
 .ck li{padding:7px 0;color:var(--mu)}.ck li.d{color:var(--ink)}.ck li.d::before{content:"✓ ";color:var(--leaf);font-weight:700}.ck li:not(.d)::before{content:"○ "}
-.sum{background:var(--leaf);color:#fff;border-radius:22px;padding:18px;margin:10px 0 14px}
+.sum{background:#ffe9a8;color:var(--ink);border-radius:22px;padding:18px;margin:10px 0 14px}
 .sum .money{font-size:44px;margin:4px 0}
-.sum .bar{background:rgba(255,255,255,.25);height:8px}.sum .bar i{background:var(--butter)}
+.sum .bar{background:rgba(0,0,0,.1);height:8px}.sum .bar i{background:var(--tom)}
 .tabs{display:flex;gap:8px;margin-bottom:12px}
 .tabs button{flex:1;padding:11px;border-radius:12px;border:1.5px solid var(--bd);background:var(--card);font-weight:600}
 .tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
